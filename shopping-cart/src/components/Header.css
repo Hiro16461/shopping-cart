@@ -1,0 +1,21 @@
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+	border: 1px solid transparent;
+	box-shadow: 0 4px 2px -2px rgba(0, 0, 0, 0.2);
+}
+
+.home-shop a {
+	padding: 0 5px;
+}
+
+.general-store {
+	font-weight: bold;
+}
+
+a {
+	text-decoration: none;
+	color: black;
+}
